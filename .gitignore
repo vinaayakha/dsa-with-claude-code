@@ -1,0 +1,11 @@
+# Rust build artifacts
+rust/target/
+
+# C build artifacts
+c/bin/
+
+# Editor/IDE
+.DS_Store
+*.swp
+.vscode/
+.idea/
